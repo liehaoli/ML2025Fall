@@ -207,6 +207,7 @@ vutils.save_image(generated_images_save, output_path, normalize=True, nrow=8)
 
 print(f"Generated {args.num_images} images and saved to {output_path}")
 
+# Final output
 print("\nDisplaying generated results:")
 plt.figure(figsize=(8, 8))
 plt.axis("off")
